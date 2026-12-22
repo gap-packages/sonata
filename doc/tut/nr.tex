@@ -86,7 +86,7 @@ positions of the elements of `G' in
     [ [ 1, 1, 1, 1 ], [ 1, 1, 2, 2 ], [ 1, 2, 4, 3 ], [ 1, 2, 3, 4 ] ]
 \endexample
 
-Now we are in position to define a nearring multiplication:
+Now we are in a position to define a nearring multiplication:
 \beginexample
     gap> mul:=NearRingMultiplicationByOperationTable(                        
     >             G, table, AsSortedList(G) );
@@ -197,14 +197,14 @@ Let's see what we've got:
 \endexample
 
 Obviously, we've got the correct nearring.
-Let's make for sure:
+Let's make sure:
 
 \beginexample
     gap> IsIsomorphicNearRing( N, T );
     true
 \endexample
 
-However, `N' and `T' are certaily not equal:
+However, `N' and `T' are certainly not equal:
 
 \beginexample
     gap> N = T;
